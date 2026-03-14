@@ -1,0 +1,77 @@
+{
+    "name": "laranode-vscode",
+    "displayName": "LaraNode Support",
+    "description": "Powerful, expressive, and elegant Node.js framework support for VS Code.",
+    "version": "0.0.1",
+    "publisher": "sslwireless",
+    "engines": {
+        "vscode": "^1.75.0"
+    },
+    "categories": [
+        "Programming Languages",
+        "Snippets"
+    ],
+    "activationEvents": [
+        "onLanguage:edge",
+        "onCommand:laranode.artisan.serve",
+        "onCommand:laranode.artisan.make.controller",
+        "onCommand:laranode.artisan.make.model",
+        "onCommand:laranode.artisan.make.middleware",
+        "onCommand:laranode.artisan.make.migration"
+    ],
+    "main": "./src/extension.js",
+    "contributes": {
+        "languages": [
+            {
+                "id": "edge",
+                "aliases": [
+                    "Edge",
+                    "edge"
+                ],
+                "extensions": [
+                    ".edge"
+                ],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "edge",
+                "scopeName": "text.html.edge",
+                "path": "./syntaxes/edge.tmLanguage.json"
+            }
+        ],
+        "snippets": [
+            {
+                "language": "edge",
+                "path": "./snippets/edge-snippets.json"
+            },
+            {
+                "language": "javascript",
+                "path": "./snippets/javascript-snippets.json"
+            }
+        ],
+        "commands": [
+            {
+                "command": "laranode.artisan.serve",
+                "title": "LaraNode: Artisan Serve"
+            },
+            {
+                "command": "laranode.artisan.make.controller",
+                "title": "LaraNode: Artisan Make Controller"
+            },
+            {
+                "command": "laranode.artisan.make.model",
+                "title": "LaraNode: Artisan Make Model"
+            },
+            {
+                "command": "laranode.artisan.make.middleware",
+                "title": "LaraNode: Artisan Make Middleware"
+            },
+            {
+                "command": "laranode.artisan.make.migration",
+                "title": "LaraNode: Artisan Make Migration"
+            }
+        ]
+    }
+}

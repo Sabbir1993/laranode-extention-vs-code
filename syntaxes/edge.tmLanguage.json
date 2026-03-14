@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "Edge",
+  "scopeName": "text.html.edge",
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#directives"
+    },
+    {
+      "include": "#echo"
+    },
+    {
+      "include": "text.html.basic"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "begin": "{{--",
+      "end": "--}}",
+      "name": "comment.block.edge"
+    },
+    "echo": {
+      "begin": "{{",
+      "end": "}}",
+      "name": "variable.other.edge",
+      "patterns": [
+        {
+          "include": "source.js"
+        }
+      ]
+    },
+    "directives": {
+      "patterns": [
+        {
+          "match": "@(if|elseif|else|foreach|end|section|extends|include|layout|yield)\\b",
+          "name": "keyword.control.edge"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+    "If Statement": {
+        "prefix": "@if",
+        "body": [
+            "@if(${1:condition})",
+            "\t$0",
+            "@end"
+        ],
+        "description": "Edge If Statement"
+    },
+    "Else If Statement": {
+        "prefix": "@elseif",
+        "body": [
+            "@elseif(${1:condition})"
+        ],
+        "description": "Edge Else If Statement"
+    },
+    "Else Statement": {
+        "prefix": "@else",
+        "body": [
+            "@else"
+        ],
+        "description": "Edge Else Statement"
+    },
+    "Foreach Loop": {
+        "prefix": "@foreach",
+        "body": [
+            "@foreach(${1:item} in ${2:items})",
+            "\t$0",
+            "@end"
+        ],
+        "description": "Edge Foreach Loop"
+    },
+    "Extends": {
+        "prefix": "@extends",
+        "body": [
+            "@extends('${1:layout}')"
+        ],
+        "description": "Edge Extends Layout"
+    },
+    "Section": {
+        "prefix": "@section",
+        "body": [
+            "@section('${1:name}')",
+            "\t$0",
+            "@end"
+        ],
+        "description": "Edge Section"
+    },
+    "Yield": {
+        "prefix": "@yield",
+        "body": [
+            "@yield('${1:name}')"
+        ],
+        "description": "Edge Yield"
+    },
+    "Include": {
+        "prefix": "@include",
+        "body": [
+            "@include('${1:partial}')"
+        ],
+        "description": "Edge Include"
+    },
+    "Echo": {
+        "prefix": "{{",
+        "body": [
+            "{{ ${1:variable} }}$0"
+        ],
+        "description": "Edge Echo"
+    },
+    "Comment": {
+        "prefix": "{{--",
+        "body": [
+            "{{-- ${1:comment} --}}$0"
+        ],
+        "description": "Edge Comment"
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "LaraNode Route Get": {
+        "prefix": "route:get",
+        "body": [
+            "Route.get('${1:/}', '${2:Controller}@${3:index}');"
+        ],
+        "description": "LaraNode GET Route"
+    },
+    "LaraNode Route Group": {
+        "prefix": "route:group",
+        "body": [
+            "Route.group({ prefix: '${1:/admin}', middleware: [${2:'auth'}] }, () => {",
+            "\t$0",
+            "});"
+        ],
+        "description": "LaraNode Route Group"
+    },
+    "LaraNode Controller": {
+        "prefix": "ln:controller",
+        "body": [
+            "const Controller = use('laranode/Routing/Controller/Controller');",
+            "",
+            "class ${1:Name}Controller extends Controller {",
+            "\tasync index(req, res) {",
+            "\t\t$0",
+            "\t}",
+            "}",
+            "",
+            "module.exports = ${1:Name}Controller;"
+        ],
+        "description": "LaraNode Controller Class"
+    },
+    "LaraNode Model": {
+        "prefix": "ln:model",
+        "body": [
+            "const Model = use('laranode/Database/Loquent/Model');",
+            "",
+            "class ${1:Name} extends Model {",
+            "\tstatic table = '${2:table_name}';",
+            "\tstatic fillable = [${3}];",
+            "}",
+            "",
+            "module.exports = ${1:Name};"
+        ],
+        "description": "LaraNode Loquent Model Class"
+    },
+    "LaraNode Use Facade": {
+        "prefix": "ln:use",
+        "body": [
+            "const ${1:Facade} = use('laranode/Support/Facades/${1:Facade}');"
+        ],
+        "description": "LaraNode Facade Import"
+    }
+}
