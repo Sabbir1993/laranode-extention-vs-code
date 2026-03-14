@@ -2,7 +2,7 @@
     "name": "laranode-vscode",
     "displayName": "LaraNode Support",
     "description": "Powerful, expressive, and elegant Node.js framework support for VS Code.",
-    "version": "0.0.1",
+    "version": "0.1.0",
     "publisher": "sslwireless",
     "engines": {
         "vscode": "^1.75.0"
@@ -12,12 +12,7 @@
         "Snippets"
     ],
     "activationEvents": [
-        "onLanguage:edge",
-        "onCommand:laranode.artisan.serve",
-        "onCommand:laranode.artisan.make.controller",
-        "onCommand:laranode.artisan.make.model",
-        "onCommand:laranode.artisan.make.middleware",
-        "onCommand:laranode.artisan.make.migration"
+        "onLanguage:edge"
     ],
     "main": "./src/extension.js",
     "contributes": {
